@@ -8,5 +8,5 @@ Como utilizar os request da network:
 [ ] "Tutorial 6":https://towardsdatascience.com/scraping-data-via-network-requests-4d5a89fb1626
 
 Web Scraping com node
-[ ] "Tutorial 1":https://www.youtube.com/watch?v=BqGq9MTSt7g : Mostra como usar node e criar uma classe para extrair. Bem beginner
-[x] "Tutorial 2":https://www.youtube.com/watch?v=7FjhF6Hy9gY : Me parece que será bem instrutivo de como funciona um webscraping em node
+[x] "Tutorial 1":https://www.youtube.com/watch?v=BqGq9MTSt7g : Mostra como usar node e criar uma classe para extrair. Bem beginner
+[ ] "Tutorial 2":https://www.youtube.com/watch?v=7FjhF6Hy9gY : Me parece que será bem instrutivo de como funciona um webscraping em node
