@@ -1,8 +1,12 @@
 
 Como utilizar os request da network:
-[x] "Tutorial 1":https://www.youtube.com/watch?v=PKK7HqD8bS8 : 
-[x] "Tutorial 2":https://www.youtube.com/watch?v=msGZbEkdBjU
-[x] "Tutorial 3":https://www.youtube.com/watch?v=5mUUBkxayQ4
-[x] "Tutorial 4":https://kiwidamien.github.io/using-api-calls-via-the-network-panel.html
-[x] "Tutorial 5":https://medium.com/heedx-connect/how-to-scrape-network-traffic-89bc0dbde680
-[x] "Tutorial 6":https://towardsdatascience.com/scraping-data-via-network-requests-4d5a89fb1626
+[x] "Tutorial 1":https://www.youtube.com/watch?v=PKK7HqD8bS8 : Mostra de forma simplificada são utilizadas o request e response
+[ ] "Tutorial 2":https://www.youtube.com/watch?v=msGZbEkdBjU
+[ ] "Tutorial 3":https://www.youtube.com/watch?v=5mUUBkxayQ4
+[ ] "Tutorial 4":https://kiwidamien.github.io/using-api-calls-via-the-network-panel.html
+[ ] "Tutorial 5":https://medium.com/heedx-connect/how-to-scrape-network-traffic-89bc0dbde680
+[ ] "Tutorial 6":https://towardsdatascience.com/scraping-data-via-network-requests-4d5a89fb1626
+
+Web Scraping com node
+[ ] "Tutorial 1":https://www.youtube.com/watch?v=BqGq9MTSt7g : Mostra como usar node e criar uma classe para extrair. Bem beginner
+[x] "Tutorial 2":https://www.youtube.com/watch?v=7FjhF6Hy9gY : Me parece que será bem instrutivo de como funciona um webscraping em node
