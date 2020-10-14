@@ -1,7 +1,7 @@
 
 Como utilizar os request da network:
 [x] "Tutorial 1":https://www.youtube.com/watch?v=PKK7HqD8bS8 : Mostra de forma simplificada são utilizadas o request e response
-[ ] "Tutorial 2":https://www.youtube.com/watch?v=msGZbEkdBjU
+[x] "Tutorial 2":https://www.youtube.com/watch?v=msGZbEkdBjU : Tutorial de como utilizar dev tools e o google tag manager. Acho que não vai adiantar em muita coisa, mas verificar como funciona isso
 [ ] "Tutorial 3":https://www.youtube.com/watch?v=5mUUBkxayQ4
 [ ] "Tutorial 4":https://kiwidamien.github.io/using-api-calls-via-the-network-panel.html
 [ ] "Tutorial 5":https://medium.com/heedx-connect/how-to-scrape-network-traffic-89bc0dbde680
